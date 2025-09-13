@@ -1,0 +1,1 @@
+{"feature_columns": ["age", "children", "familyMembers", "income", "yearsEmployed", "AGE_YEARS", "EMPLOYMENT_YEARS", "INCOME_PER_FAMILY", "INCOME_PER_EMPLOYMENT_YEAR", "EMPLOYMENT_RATIO", "employmentStatus_Unemployed", "ownCar_Yes", "ownRealty_Yes"]}

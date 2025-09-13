@@ -1,0 +1,8 @@
+{
+  "approach": "stacking_logistic",
+  "threshold": 0.125626624027364,
+  "metrics": {
+    "ROC_AUC": 0.6855586906099806,
+    "AP": 0.28182238434226053
+  }
+}

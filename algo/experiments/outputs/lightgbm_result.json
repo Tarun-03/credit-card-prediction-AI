@@ -1,0 +1,8 @@
+{
+  "approach": "lightgbm_only",
+  "threshold": 0.37734130241765923,
+  "metrics": {
+    "ROC_AUC": 0.6924608522758974,
+    "AP": 0.2851837512428009
+  }
+}
